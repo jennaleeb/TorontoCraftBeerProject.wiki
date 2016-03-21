@@ -39,10 +39,10 @@
 - Use Shiny/other visualization tool to allow user to enter or choose a beer they like, and then it will find the beer’s “nearest neighbours”
 
 ## Resources/Helpful things
-http://adn.biol.umontreal.ca/~numericalecology/data/scotch.html
-Textbook chapter link
-Shiny: https://www.rstudio.com/products/shiny/shiny-user-showcase/
-https://www.hopunion.com/hop-varieties/
-R package for similarity/distance measuring: http://artax.karlin.mff.cuni.cz/r-help/library/proxy/html/dist.html
+- http://adn.biol.umontreal.ca/~numericalecology/data/scotch.html
+- [Scotch case study](https://books.google.ca/books?id=EZAtAAAAQBAJ&pg=PA146&lpg=PA146&dq=whiskey+euclidean+distance&source=bl&ots=yj_NPq4QGZ&sig=1AH9VYcAvxPiczAMVXkQ55bDJ-s&hl=en&sa=X&ved=0ahUKEwjP9qyHiI7LAhVCbz4KHbkwCOgQ6AEIIzAB#v=onepage&q=whiskey%20euclidean%20distance&f=false)
+- Shiny: https://www.rstudio.com/products/shiny/shiny-user-showcase/
+- https://www.hopunion.com/hop-varieties/
+- R package for similarity/distance measuring: http://artax.karlin.mff.cuni.cz/r-help/library/proxy/html/dist.html
 
 
