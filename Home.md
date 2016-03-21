@@ -13,9 +13,10 @@
 
 ## Attributes brainstorming
 
-| *Attribute*   |      *Value*      |
+| **Attribute**   |      **Value**      |
 |----------|:-------------:|
-| col 1 is |  left-aligned |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
+| Colour |  Dark, light, yellow, amber, brown, cloudy, clear… [unfiltered vs filtered] |
+| Taste |    light/crisp, bitter, fruity, sweet, hoppy, citron, sour, malty (sweet, caramel), smoke…
+fruit+sweet is very different than fruity+sour, so I think we should be careful about this.    |
+| Body | right-aligned |
 
