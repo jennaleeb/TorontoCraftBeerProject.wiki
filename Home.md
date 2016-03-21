@@ -16,6 +16,9 @@
 | **Attribute**   |      **Value**      |
 |----------|:-------------:|
 | Colour |  Dark, light, yellow, amber, brown, cloudy, clear… [unfiltered vs filtered] |
-| Taste |    light/crisp, bitter, fruity, sweet, hoppy, citron, sour, malty (sweet, caramel), smoke…fruit+sweet is very different than fruity+sour, so I think we should be careful about this.|
-| Body | right-aligned |
+| Taste |    light/crisp, bitter, fruity, sweet, hoppy, citron, sour, malty (sweet, caramel)|
+| Body | Rich, full, light, slick, creamy, oily, heavy, velvety, sweet, dry, thick, thin... |
+| Carbonation | Soft, effervescent, bubbly, gentle, low carbonation, highly carbonated...|
+| Hops used | Two main types of hops: bittering and aromatic. The hop itself also has an acidity index. The higher the alpha-acid index, the greater the bitterness. We could just get brewers to estimate bitterness of hops on a numerical scale, and then maybe think of a way to classify aromatic hops. |
+| Alcohol content | %|
 
