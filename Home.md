@@ -11,6 +11,10 @@
 - stouts, cream ales and porters are very different in terms of colour and taste to ales and lagers. I will try to think of markers for them. I guess a stout would be creamy/velvety, low carbonation, dark for now. Often stouts/porters are coffee or chocolate falvoured. [fun fact, the only difference between st ambroise cream and pale ale is cream all has nitrogen added, but the beers taste completely different]
 - We could look at type of beer, ie IPA, ESB, blonde, etc. but this might also take the fun out of the idea. If people generally go for IPAs, it might be better to not classify by type and try to recommend some different styles.
 
+***
+
+- Add descriptors from key (ie color.1 --> pale yellow) back to page in Shiny app
+
 ### 1. Attributes brainstorming
 
 | **Attribute**   |      **Value**      |
